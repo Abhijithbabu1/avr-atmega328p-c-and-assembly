@@ -1,0 +1,41 @@
+# Build output
+build/
+dist/
+Debug/
+Release/
+out/
+bin/
+obj/
+.pio/
+.gradle/
+node_modules/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vs/
+.vscode/
+.metadata/
+.history/
+
+# Archives, binaries, media, models
+*.zip
+*.rar
+*.7z
+*.deb
+*.apk
+*.exe
+*.dll
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Secrets
+.env
+*.pem
+*.key
